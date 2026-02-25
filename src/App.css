@@ -1,0 +1,72 @@
+/* --- Home Page (Production Standard) --- */
+
+.home-wrapper {
+  width: 100%;
+  margin-top: 70px;
+}
+
+.outerContainer {
+  width: 100%;
+  min-height: 50vh;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+    url("https://images.unsplash.com/photo-1528360983277-13d401cdc186?fm=jpg&q=60&w=3000")
+      center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  text-align: center;
+}
+
+.hero-content {
+  max-width: 800px;
+  background-color: #eeeeee00;
+}
+
+.hero-content h1 {
+  color: white;
+  font-size: clamp(1.8rem, 5vw, 3.5rem);
+  text-shadow: 3px 3px 15px rgba(255, 0, 0, 0.7);
+  margin-bottom: 20px;
+}
+
+.hero-content p {
+  color: #eee;
+  font-size: clamp(0.9rem, 2vw, 1.2rem);
+  line-height: 1.6;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.status-msg {
+  text-align: center;
+  color: red;
+  padding: 50px;
+  font-size: 1.2rem;
+}
+
+@media (max-width: 768px) {
+  .outerContainer {
+    min-height: 40vh;
+    padding: 40px 15px;
+  }
+}
+
+/*RecentPost Styling*/
+
+.postList {
+  max-height: 50vh;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 25px;
+  width: 100%;
+  padding: 20px;
+}
+
+@media (min-width: 600px) {
+  .postList {
+    grid-template-columns: 1fr;
+    padding: 10px;
+  }
+}
